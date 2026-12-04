@@ -6,6 +6,7 @@ const SECTIONS = [
   { id: "slot-about", file: "sections/about.html" },
   { id: "slot-experience", file: "sections/experience.html" },
   { id: "slot-skills", file: "sections/skills.html" },
+  { id: "slot-projects", file: "sections/projects.html" },
   { id: "slot-contact", file: "sections/contact.html" },
 ];
 
