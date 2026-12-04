@@ -51,6 +51,32 @@ async function loadSections() {
 }
 
 /* ═══════════════════════════════════════════════
+   PROJECTS LOAD MORE
+═══════════════════════════════════════════════ */
+function setupProjectsLoadMore() {
+  const grid = document.getElementById("projects-grid");
+  const btn = document.getElementById("projects-load-more");
+  if (!grid || !btn) return;
+
+  const BATCH = 6;
+  const hidden = Array.from(grid.querySelectorAll(".proj-hidden"));
+
+  function revealBatch() {
+    const toShow = hidden.filter((el) => el.classList.contains("proj-hidden")).slice(0, BATCH);
+    toShow.forEach((el) => {
+      el.classList.remove("proj-hidden");
+      el.classList.add("vis");
+    });
+    if (hidden.every((el) => !el.classList.contains("proj-hidden"))) {
+      btn.hidden = true;
+    }
+  }
+
+  btn.addEventListener("click", revealBatch);
+  btn.hidden = hidden.length === 0;
+}
+
+/* ═══════════════════════════════════════════════
    INIT
 ═══════════════════════════════════════════════ */
 function init() {
@@ -107,6 +133,9 @@ function init() {
     el.style.transitionDelay = `${(i % 3) * 0.07}s`;
     io.observe(el);
   });
+
+  /* projects load more */
+  setupProjectsLoadMore();
 
   /* hero reveal */
   requestAnimationFrame(() => {

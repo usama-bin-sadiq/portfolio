@@ -5,179 +5,250 @@
       <h2 class="st">Engineering portfolio</h2>
       <span class="sr"></span>
     </div>
-    <p class="section-lead">
+    <p class="sg-desc" style="margin: -4px 0 24px; max-width: 65ch">
       15 production-ready projects across NestJS and Express.js. Every project
       uses a unique combination of ORM, UI library, and state management. All
       deployable with Docker. Zero <code>any</code> types. Full PRD + system
       design docs on every repository.
     </p>
 
-    <div class="proj-grid">
-      <!-- Featured: Senior / Microservices -->
-      <article class="proj-card ei proj-featured">
-        <div class="proj-header">
-          <span class="proj-badge">Senior</span>
-          <span class="proj-badge proj-badge-accent">Microservices</span>
-        </div>
-        <h3 class="proj-title">EventFlow — Ticketing Platform</h3>
-        <p class="proj-desc">
-          White-label, microservices-based event ticketing platform. Express.js
-          + Sequelize + DDD + Clean Architecture. Database-per-service, Redis
-          event bus, real-time check-in analytics.
-        </p>
-        <div class="proj-tags">
-          <span class="sk-tag">Express.js</span>
+    <div class="sk-grid" id="projects-grid">
+
+      <div class="sg">
+        <div class="sg-t">EventFlow — Ticketing Platform</div>
+        <p class="sg-desc">White-label, microservices-based event ticketing platform. Express.js + Sequelize + DDD + Clean Architecture. Database-per-service, Redis event bus, real-time check-in analytics.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
           <span class="sk-tag">Sequelize</span>
           <span class="sk-tag">Chakra UI</span>
           <span class="sk-tag">Jotai</span>
           <span class="sk-tag">Redis</span>
           <span class="sk-tag">Docker</span>
         </div>
-        <div class="proj-footer">
-          <a href="https://github.com/usama-bin-sadiq/eventflow-ticketing" class="proj-link" target="_blank" rel="noopener">View repository →</a>
-        </div>
-      </article>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/eventflow-ticketing" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
 
-      <!-- Featured: AI / RAG -->
-      <article class="proj-card ei proj-featured">
-        <div class="proj-header">
-          <span class="proj-badge">Senior</span>
-          <span class="proj-badge proj-badge-accent">AI / RAG</span>
-        </div>
-        <h3 class="proj-title">RAGFlow AI — RAG Chatbot</h3>
-        <p class="proj-desc">
-          Self-hosted RAG chatbot with document upload, pgvector embeddings, and
-          citation-backed answers. NestJS + pgvector + shadcn/ui. Private by
-          default.
-        </p>
-        <div class="proj-tags">
-          <span class="sk-tag">NestJS</span>
+      <div class="sg">
+        <div class="sg-t">RAGFlow AI — RAG Chatbot</div>
+        <p class="sg-desc">Self-hosted RAG chatbot with document upload, pgvector embeddings, and citation-backed answers. NestJS + pgvector + shadcn/ui. Private by default.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">NestJS</span>
           <span class="sk-tag">pgvector</span>
           <span class="sk-tag">OpenAI</span>
           <span class="sk-tag">shadcn/ui</span>
           <span class="sk-tag">Zustand</span>
         </div>
-        <div class="proj-footer">
-          <a href="https://github.com/usama-bin-sadiq/ragflow-ai-chatbot" class="proj-link" target="_blank" rel="noopener">View repository →</a>
-        </div>
-      </article>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/ragflow-ai-chatbot" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
 
-      <!-- Featured: AI Agents -->
-      <article class="proj-card ei proj-featured">
-        <div class="proj-header">
-          <span class="proj-badge">Senior</span>
-          <span class="proj-badge proj-badge-accent">AI Agents</span>
-        </div>
-        <h3 class="proj-title">NestAI — Agent Platform</h3>
-        <p class="proj-desc">
-          Multi-agent orchestration platform with task delegation, shared
-          memory, and tool use. NestJS + TypeORM + pgvector. Chakra UI + Jotai.
-        </p>
-        <div class="proj-tags">
-          <span class="sk-tag">NestJS</span>
+      <div class="sg">
+        <div class="sg-t">NestAI — Agent Platform</div>
+        <p class="sg-desc">Multi-agent orchestration platform with task delegation, shared memory, and tool use. NestJS + TypeORM + pgvector. Chakra UI + Jotai.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">NestJS</span>
           <span class="sk-tag">TypeORM</span>
           <span class="sk-tag">pgvector</span>
           <span class="sk-tag">Chakra UI</span>
           <span class="sk-tag">Jotai</span>
         </div>
-        <div class="proj-footer">
-          <a href="https://github.com/usama-bin-sadiq/nestai-agent-platform" class="proj-link" target="_blank" rel="noopener">View repository →</a>
-        </div>
-      </article>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/nestai-agent-platform" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
 
-      <!-- InvoiceFlow -->
-      <article class="proj-card ei">
-        <div class="proj-header"><span class="proj-badge">Mid</span></div>
-        <h3 class="proj-title">InvoiceFlow — B2B SaaS</h3>
-        <p class="proj-desc">
-          Multi-tenant invoicing SaaS. NestJS + Prisma + shadcn/ui. Stripe,
-          JWT, RBAC, PDF generation, revenue analytics.
-        </p>
-        <div class="proj-tags">
-          <span class="sk-tag">NestJS</span>
+      <div class="sg">
+        <div class="sg-t">InvoiceFlow — B2B SaaS</div>
+        <p class="sg-desc">Multi-tenant invoicing SaaS. NestJS + Prisma + shadcn/ui. Stripe, JWT, RBAC, PDF generation, revenue analytics.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">NestJS</span>
           <span class="sk-tag">Prisma</span>
           <span class="sk-tag">shadcn/ui</span>
           <span class="sk-tag">Zustand</span>
           <span class="sk-tag">Stripe</span>
         </div>
-        <div class="proj-footer">
-          <a href="https://github.com/usama-bin-sadiq/invoiceflow-saas" class="proj-link" target="_blank" rel="noopener">View repository →</a>
-        </div>
-      </article>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/invoiceflow-saas" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
 
-      <!-- ShortStack -->
-      <article class="proj-card ei">
-        <div class="proj-header"><span class="proj-badge">Mid</span></div>
-        <h3 class="proj-title">ShortStack — URL Shortener</h3>
-        <p class="proj-desc">
-          High-throughput URL shortener with real-time analytics. Express.js +
-          TypeORM + MUI. Redis caching, rate limiting, BullMQ aggregation.
-        </p>
-        <div class="proj-tags">
-          <span class="sk-tag">Express.js</span>
+      <div class="sg">
+        <div class="sg-t">ShortStack — URL Shortener</div>
+        <p class="sg-desc">High-throughput URL shortener with real-time analytics. Express.js + TypeORM + MUI. Redis caching, rate limiting, BullMQ aggregation.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
           <span class="sk-tag">TypeORM</span>
           <span class="sk-tag">MUI v5</span>
           <span class="sk-tag">Redux Toolkit</span>
           <span class="sk-tag">BullMQ</span>
         </div>
-        <div class="proj-footer">
-          <a href="https://github.com/usama-bin-sadiq/shortstack-api" class="proj-link" target="_blank" rel="noopener">View repository →</a>
-        </div>
-      </article>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/shortstack-api" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
 
-      <!-- DocFlow -->
-      <article class="proj-card ei">
-        <div class="proj-header"><span class="proj-badge">Senior</span></div>
-        <h3 class="proj-title">DocFlow — Real-time Docs</h3>
-        <p class="proj-desc">
-          Real-time collaborative document editing. NestJS + Prisma + WebSocket.
-          MUI v5 + Redux Toolkit. Presence, comments, version history.
-        </p>
-        <div class="proj-tags">
-          <span class="sk-tag">NestJS</span>
+      <div class="sg">
+        <div class="sg-t">DocFlow — Real-time Docs</div>
+        <p class="sg-desc">Real-time collaborative document editing. NestJS + Prisma + WebSocket. MUI v5 + Redux Toolkit. Presence, comments, version history.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">NestJS</span>
           <span class="sk-tag">Prisma</span>
           <span class="sk-tag">WebSocket</span>
           <span class="sk-tag">MUI v5</span>
           <span class="sk-tag">Redis</span>
         </div>
-        <div class="proj-footer">
-          <a href="https://github.com/usama-bin-sadiq/docflow-collab" class="proj-link" target="_blank" rel="noopener">View repository →</a>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/docflow-collab" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <!-- hidden until Load more -->
+      <div class="sg proj-hidden">
+        <div class="sg-t">AuthFlow — Identity Platform</div>
+        <p class="sg-desc">Secure authentication with OAuth2, SSO, MFA, and user management. Express.js + MikroORM + Ant Design + MobX + TanStack Query.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
+          <span class="sk-tag">MikroORM</span>
+          <span class="sk-tag">Ant Design</span>
+          <span class="sk-tag">MobX</span>
+          <span class="sk-tag">JWT</span>
         </div>
-      </article>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/authflow-identity" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">FileFlow — File Sharing</div>
+        <p class="sg-desc">Secure file sharing with access controls, expiration, and audit logs. Express.js + Prisma + MUI v5 + Redux Toolkit + SWR.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
+          <span class="sk-tag">Prisma</span>
+          <span class="sk-tag">MUI v5</span>
+          <span class="sk-tag">Redux Toolkit</span>
+          <span class="sk-tag">S3</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/fileflow-sharing" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">ChatFlow — Real-time Chat</div>
+        <p class="sg-desc">Real-time chat with rooms, direct messages, and presence. NestJS + TypeORM + Chakra UI + Jotai + SWR. WebSocket + Redis pub/sub.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">NestJS</span>
+          <span class="sk-tag">TypeORM</span>
+          <span class="sk-tag">WebSocket</span>
+          <span class="sk-tag">Chakra UI</span>
+          <span class="sk-tag">Jotai</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/chatflow-realtime" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">BlogFlow — CMS</div>
+        <p class="sg-desc">Content management system for blogging. NestJS + Sequelize + shadcn/ui + Zustand + TanStack Query. Draft/publish, categories, SEO.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">NestJS</span>
+          <span class="sk-tag">Sequelize</span>
+          <span class="sk-tag">shadcn/ui</span>
+          <span class="sk-tag">Zustand</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/blogflow-cms" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">PayFlow — Payments</div>
+        <p class="sg-desc">Simple payment processing with Stripe. Express.js + Sequelize + shadcn/ui + Zustand + TanStack Query. Invoice generation, payment tracking.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
+          <span class="sk-tag">Sequelize</span>
+          <span class="sk-tag">Stripe</span>
+          <span class="sk-tag">shadcn/ui</span>
+          <span class="sk-tag">Zustand</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/payflow-payments" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">MonitorFlow — Uptime</div>
+        <p class="sg-desc">Website/API uptime monitoring with alerts and status pages. Express.js + TypeORM + Chakra UI + Jotai + SWR + Redis.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
+          <span class="sk-tag">TypeORM</span>
+          <span class="sk-tag">Chakra UI</span>
+          <span class="sk-tag">Jotai</span>
+          <span class="sk-tag">Redis</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/monitorflow-uptime" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">FlowHub — Analytics</div>
+        <p class="sg-desc">Self-hosted analytics platform. NestJS + MikroORM + Ant Design + MobX + TanStack Query. Event tracking, funnels, retention, export.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">NestJS</span>
+          <span class="sk-tag">MikroORM</span>
+          <span class="sk-tag">Ant Design</span>
+          <span class="sk-tag">MobX</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/flowhub-analytics" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">DocuFlow AI — Document Q&A</div>
+        <p class="sg-desc">AI-powered document Q&A with source citations. Express.js + Pinecone + MUI v5 + Redux Toolkit + SWR. Multi-format upload.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
+          <span class="sk-tag">Pinecone</span>
+          <span class="sk-tag">OpenAI</span>
+          <span class="sk-tag">MUI v5</span>
+          <span class="sk-tag">Redux Toolkit</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/docuflow-ai-qa" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
+      <div class="sg proj-hidden">
+        <div class="sg-t">TaskFlow — Task Manager</div>
+        <p class="sg-desc">Simple task management. Express.js + MikroORM + Ant Design + MobX + SWR. Categories, priorities, due dates, completion.</p>
+        <div class="sk-tags">
+          <span class="sk-tag primary">Express.js</span>
+          <span class="sk-tag">MikroORM</span>
+          <span class="sk-tag">Ant Design</span>
+          <span class="sk-tag">MobX</span>
+          <span class="sk-tag">SWR</span>
+        </div>
+        <p class="sg-desc" style="margin-top: 16px"><a href="https://github.com/usama-bin-sadiq/taskflow-taskmanager" class="sk-tag primary" target="_blank" rel="noopener" style="text-decoration: none">View repository →</a></p>
+      </div>
+
     </div>
 
-    <div class="proj-all">
-      <a href="https://github.com/usama-bin-sadiq" class="proj-link-all" target="_blank" rel="noopener">
-        View all 15 projects on GitHub →
-      </a>
+    <div style="text-align: center; margin: 24px 0">
+      <button id="projects-load-more" class="sk-tag primary" type="button" style="text-decoration: none; padding: 10px 18px; font-size: 0.9rem; cursor: pointer">
+        Load more
+      </button>
     </div>
 
     <!-- Full project matrix -->
-    <details class="proj-matrix">
-      <summary>Full project matrix — technology diversity guarantee</summary>
-      <div class="proj-table-wrap">
-        <table class="proj-table">
+    <details style="margin-top: 24px; border: 1px solid var(--bdr); border-radius: var(--radius-md); background: var(--bg2); padding: 16px 20px">
+      <summary style="cursor: pointer; font-weight: 600; color: var(--txt)">Full project matrix — technology diversity guarantee</summary>
+      <div style="margin-top: 16px; overflow-x: auto">
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.82rem">
           <thead>
-            <tr>
-              <th>#</th><th>Project</th><th>Backend</th><th>ORM</th><th>UI</th><th>State</th><th>Level</th>
+            <tr style="color: var(--gold); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem">
+              <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--bdr)">#</th>
+              <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--bdr)">Project</th>
+              <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--bdr)">Backend</th>
+              <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--bdr)">ORM</th>
+              <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--bdr)">UI</th>
+              <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--bdr)">State</th>
+              <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--bdr)">Level</th>
             </tr>
           </thead>
-          <tbody>
-            <tr><td>1</td><td>InvoiceFlow</td><td>NestJS</td><td>Prisma</td><td>shadcn/ui</td><td>Zustand + TanStack Query</td><td>Mid</td></tr>
-            <tr><td>2</td><td>ShortStack</td><td>Express.js</td><td>TypeORM</td><td>MUI v5</td><td>Redux Toolkit + SWR</td><td>Mid</td></tr>
-            <tr><td>3</td><td>EventFlow</td><td>Express.js</td><td>Sequelize</td><td>Chakra UI</td><td>Jotai + SWR</td><td>Senior</td></tr>
-            <tr><td>4</td><td>TaskFlow</td><td>Express.js</td><td>MikroORM</td><td>Ant Design</td><td>MobX + SWR</td><td>Junior</td></tr>
-            <tr><td>5</td><td>BlogFlow</td><td>NestJS</td><td>Sequelize</td><td>shadcn/ui</td><td>Zustand + TanStack Query</td><td>Mid</td></tr>
-            <tr><td>6</td><td>FileFlow</td><td>Express.js</td><td>Prisma</td><td>MUI v5</td><td>Redux Toolkit + SWR</td><td>Senior</td></tr>
-            <tr><td>7</td><td>ChatFlow</td><td>NestJS</td><td>TypeORM</td><td>Chakra UI</td><td>Jotai + SWR</td><td>Mid</td></tr>
-            <tr><td>8</td><td>AuthFlow</td><td>Express.js</td><td>MikroORM</td><td>Ant Design</td><td>MobX + TanStack Query</td><td>Senior</td></tr>
-            <tr><td>9</td><td>PayFlow</td><td>Express.js</td><td>Sequelize</td><td>shadcn/ui</td><td>Zustand + TanStack Query</td><td>Junior</td></tr>
-            <tr><td>10</td><td>DocFlow</td><td>NestJS</td><td>Prisma</td><td>MUI v5</td><td>Redux Toolkit + SWR</td><td>Senior</td></tr>
-            <tr><td>11</td><td>MonitorFlow</td><td>Express.js</td><td>TypeORM</td><td>Chakra UI</td><td>Jotai + SWR</td><td>Mid</td></tr>
-            <tr><td>12</td><td>FlowHub</td><td>NestJS</td><td>MikroORM</td><td>Ant Design</td><td>MobX + TanStack Query</td><td>Senior</td></tr>
-            <tr><td>13</td><td>RAGFlow AI</td><td>NestJS</td><td>pgvector</td><td>shadcn/ui</td><td>Zustand + TanStack Query</td><td>Senior</td></tr>
-            <tr><td>14</td><td>DocuFlow AI</td><td>Express.js</td><td>Pinecone</td><td>MUI v5</td><td>Redux Toolkit + SWR</td><td>Mid</td></tr>
-            <tr><td>15</td><td>NestAI Agent</td><td>NestJS</td><td>TypeORM + Vector</td><td>Chakra UI</td><td>Jotai + SWR</td><td>Senior</td></tr>
+          <tbody style="color: var(--t2)">
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">1</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">InvoiceFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestJS</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Prisma</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">shadcn/ui</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Zustand + TanStack Query</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Mid</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">2</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">ShortStack</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">TypeORM</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MUI v5</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Redux Toolkit + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Mid</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">3</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">EventFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Sequelize</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Chakra UI</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Jotai + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Senior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">4</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">TaskFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MikroORM</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Ant Design</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MobX + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Junior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">5</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">BlogFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestJS</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Sequelize</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">shadcn/ui</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Zustand + TanStack Query</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Mid</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">6</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">FileFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Prisma</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MUI v5</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Redux Toolkit + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Senior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">7</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">ChatFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestJS</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">TypeORM</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Chakra UI</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Jotai + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Mid</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">8</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">AuthFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MikroORM</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Ant Design</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MobX + TanStack Query</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Senior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">9</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">PayFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Sequelize</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">shadcn/ui</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Zustand + TanStack Query</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Junior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">10</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">DocFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestJS</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Prisma</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MUI v5</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Redux Toolkit + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Senior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">11</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MonitorFlow</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">TypeORM</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Chakra UI</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Jotai + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Mid</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">12</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">FlowHub</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestJS</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MikroORM</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Ant Design</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MobX + TanStack Query</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Senior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">13</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">RAGFlow AI</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestJS</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">pgvector</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">shadcn/ui</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Zustand + TanStack Query</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Senior</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">14</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">DocuFlow AI</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Express.js</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Pinecone</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">MUI v5</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Redux Toolkit + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Mid</td></tr>
+            <tr><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">15</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestAI Agent</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">NestJS</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">TypeORM + Vector</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Chakra UI</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Jotai + SWR</td><td style="padding: 8px 12px; border-bottom: 1px solid var(--bdr)">Senior</td></tr>
           </tbody>
         </table>
       </div>
