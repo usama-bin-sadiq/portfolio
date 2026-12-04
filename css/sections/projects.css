@@ -1,30 +1,17 @@
 /* ═══ PROJECTS SECTION ═══
-   Uses .sg card style from skills.css for visual consistency. */
+   Cards reuse .sg + .sg-t + .sg-desc + .sk-tag from skills.css
+   for identical styling to the "Tools I use" section. */
 
-#projects .sg::before {
-  content: none;
-}
-
-/* hidden until Load more */
+/* hide projects not yet revealed */
 .proj-hidden {
   display: none;
 }
 
+/* "Load more" uses .sk-tag.primary (same gold pill as skills) */
 #projects-load-more {
-  border: 1px solid var(--gold);
-  background: rgba(212, 170, 78, 0.09);
-  color: var(--gold-lt);
-  border-radius: 999px;
+  cursor: pointer;
   padding: 10px 18px;
   font-size: 0.9rem;
-  cursor: pointer;
-  transition: background 0.2s, border-color 0.2s, transform 0.2s;
-}
-
-#projects-load-more:hover {
-  background: rgba(212, 170, 78, 0.16);
-  border-color: var(--bhi);
-  transform: translateY(-1px);
 }
 
 #projects-load-more[hidden] {
