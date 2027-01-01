@@ -1,1 +1,16 @@
+# deps
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# env files
+.env
+.env.local
+.env*.local
+
+# misc
 Usama_Bin_Sadiq*.md
+.DS_Store
+*.pem

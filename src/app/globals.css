@@ -1,0 +1,305 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* ─────────────────────────────────────────
+   DESIGN TOKENS  — dark (default)
+───────────────────────────────────────── */
+:root {
+  /* backgrounds */
+  --bg-base:    #090c12;
+  --bg-surface: #0e131b;
+  --bg-raised:  #131a24;
+  --bg-overlay: #1a2231;
+
+  /* borders */
+  --border:       rgba(232, 237, 243, 0.09);
+  --border-hover: rgba(232, 237, 243, 0.18);
+  --border-focus: rgba(212, 170, 78, 0.5);
+
+  /* gold accent */
+  --gold:       #d4aa4e;
+  --gold-light: #f0cc72;
+  --gold-dark:  #a8882e;
+  --gold-muted: rgba(212, 170, 78, 0.12);
+  --gold-dim:   rgba(212, 170, 78, 0.08);
+
+  /* text */
+  --text-primary:   #edf0f5;
+  --text-secondary: rgba(237, 240, 245, 0.72);
+  --text-tertiary:  rgba(237, 240, 245, 0.48);
+  --text-disabled:  rgba(237, 240, 245, 0.28);
+
+  /* status */
+  --green:       #5dd68a;
+  --green-muted: rgba(93, 214, 138, 0.1);
+
+  /* gradients */
+  --grad-gold: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  --grad-page: linear-gradient(180deg, #0b1018 0%, var(--bg-base) 40%, #090d13 100%);
+
+  /* layout */
+  --gutter:     clamp(24px, 5vw, 64px);
+  --max-width:  1160px;
+  --nav-height: 68px;
+
+  /* radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* motion */
+  --ease:   cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-o: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.18s;
+  --dur-base: 0.3s;
+  --dur-slow: 0.6s;
+
+  /* navbar */
+  --nav-bg:         rgba(9, 12, 18, 0.85);
+  --nav-bg-scroll:  rgba(9, 12, 18, 0.97);
+  --noise-opacity:  0.022;
+
+  /* ── FONT SCALE ──
+     Use these everywhere. Never write rem values below 0.75rem.
+  */
+  --text-xs:   0.75rem;   /* 12px  — labels, mono tags               */
+  --text-sm:   0.875rem;  /* 14px  — body small, card descriptions   */
+  --text-base: 1rem;      /* 16px  — body copy                       */
+  --text-lg:   1.125rem;  /* 18px  — lead text, card titles          */
+  --text-xl:   1.25rem;   /* 20px  — sub-headings                    */
+  --text-2xl:  1.5rem;    /* 24px  — section titles small            */
+  --text-3xl:  1.875rem;  /* 30px  — section titles                  */
+  --text-4xl:  2.25rem;   /* 36px  — section titles large            */
+  --text-5xl:  3rem;      /* 48px  — hero name                       */
+  --text-hero: clamp(3.5rem, 7vw, 6rem); /* fluid hero headline      */
+}
+
+/* ─────────────────────────────────────────
+   LIGHT MODE OVERRIDES
+───────────────────────────────────────── */
+.light {
+  --bg-base:    #f7f5f0;
+  --bg-surface: #f0ede6;
+  --bg-raised:  #ebe7de;
+  --bg-overlay: #e4dfd4;
+
+  --border:       rgba(60, 50, 35, 0.1);
+  --border-hover: rgba(60, 50, 35, 0.2);
+  --border-focus: rgba(168, 136, 46, 0.55);
+
+  --gold:       #b8892a;
+  --gold-light: #d4aa4e;
+  --gold-dark:  #8a6415;
+  --gold-muted: rgba(184, 137, 42, 0.14);
+  --gold-dim:   rgba(184, 137, 42, 0.07);
+
+  --text-primary:   #1a1410;
+  --text-secondary: rgba(26, 20, 16, 0.70);
+  --text-tertiary:  rgba(26, 20, 16, 0.48);
+  --text-disabled:  rgba(26, 20, 16, 0.28);
+
+  --green:       #1e8a4a;
+  --green-muted: rgba(30, 138, 74, 0.1);
+
+  --grad-page: linear-gradient(180deg, #f2efe8 0%, var(--bg-base) 40%, #ede9e0 100%);
+
+  --nav-bg:        rgba(247, 245, 240, 0.85);
+  --nav-bg-scroll: rgba(247, 245, 240, 0.97);
+  --noise-opacity: 0.015;
+}
+
+/* ─────────────────────────────────────────
+   RESET & BASE
+───────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px; /* explicit base so rem is predictable */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  isolation: isolate;
+  min-height: 100dvh;
+  background: var(--grad-page);
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-dm-sans), "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color var(--dur-base) var(--ease),
+              color var(--dur-base) var(--ease);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(155, 175, 199, var(--noise-opacity)) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(155, 175, 199, var(--noise-opacity)) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.dark body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 45% at 80% 0%,  rgba(69,100,137,0.13), transparent 70%),
+    radial-gradient(ellipse 44% 38% at 6%  48%, rgba(126,91,39,0.06),  transparent 74%),
+    radial-gradient(ellipse 50% 40% at 50% 100%,rgba(40,60,95,0.07),   transparent 80%);
+}
+
+/* ─────────────────────────────────────────
+   TYPOGRAPHY
+───────────────────────────────────────── */
+h1, h2, h3, h4 {
+  font-family: var(--font-dm-sans), "DM Sans", sans-serif;
+  color: var(--text-primary);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+p { font-size: var(--text-base); line-height: 1.75; }
+
+code, kbd, .mono {
+  font-family: var(--font-dm-mono), "DM Mono", monospace;
+}
+
+/* ─────────────────────────────────────────
+   LAYOUT
+───────────────────────────────────────── */
+.section-wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 100px var(--gutter);
+  position: relative;
+  z-index: 10;
+}
+
+.section-head { margin-bottom: 60px; }
+
+.section-label {
+  font-family: var(--font-dm-mono), monospace;
+  font-size: var(--text-xs);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(var(--text-3xl), 3.5vw, var(--text-4xl));
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.section-rule {
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: var(--grad-gold);
+  border-radius: 2px;
+  margin-top: 16px;
+}
+
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--border-hover) 50%, transparent 100%);
+  position: relative;
+  z-index: 10;
+}
+
+.alt-section {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transition: background var(--dur-base) var(--ease);
+}
+
+/* ─────────────────────────────────────────
+   CARD
+───────────────────────────────────────── */
+.card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition:
+    border-color var(--dur-fast) var(--ease),
+    transform    0.25s var(--ease-o),
+    box-shadow   0.25s var(--ease-o),
+    background   var(--dur-base) var(--ease);
+}
+
+.card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.22);
+}
+.light .card:hover {
+  box-shadow: 0 12px 40px rgba(0,0,0,0.10);
+}
+
+/* ─────────────────────────────────────────
+   BADGE / PILL
+───────────────────────────────────────── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-dm-mono), monospace;
+  font-size: var(--text-xs);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-sm);
+  color: var(--text-tertiary);
+  background: transparent;
+  white-space: nowrap;
+  transition: color var(--dur-fast), border-color var(--dur-fast), background var(--dur-fast);
+}
+
+.badge-primary {
+  border-color: var(--gold-dark);
+  color: var(--gold);
+  background: var(--gold-dim);
+}
+
+/* ─────────────────────────────────────────
+   FOCUS
+───────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* ─────────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .section-wrap { padding: 80px var(--gutter); }
+}
+@media (max-width: 768px) {
+  .section-wrap { padding: 64px var(--gutter); }
+  .section-head { margin-bottom: 44px; }
+}
+@media (max-width: 480px) {
+  .section-wrap { padding: 52px var(--gutter); }
+}
