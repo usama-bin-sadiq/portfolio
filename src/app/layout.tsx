@@ -17,11 +17,16 @@ const dmMono = DM_Mono({
   display: "swap",
 });
 
+const basePath = process.env.NODE_ENV === "production" ? "/portfolio" : "";
+
 export const metadata: Metadata = {
   title: "Usama Bin Sadiq — Senior Software Engineer",
   description:
     "Senior Software Engineer specialising in NestJS, Node.js, TypeScript, and PostgreSQL. 4+ years building production systems across fintech, blockchain, and international SaaS.",
-  icons: { icon: "/favicon.svg" },
+  icons: {
+    icon: `${basePath}/favicon.svg`,
+    shortcut: `${basePath}/favicon.svg`,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
