@@ -1,12 +1,17 @@
 import type { NextConfig } from "next";
 
+const isProd = process.env.NODE_ENV === "production";
+
 const nextConfig: NextConfig = {
-  output: "export",       // static HTML export for GitHub Pages
-  trailingSlash: true,    // /about/ — works better with Pages
+  output: "export",
+  trailingSlash: true,
+  // On GitHub Pages the site lives at /portfolio/ — all _next/ asset paths
+  // must be prefixed with this or they 404.
+  basePath: isProd ? "/portfolio" : "",
+  assetPrefix: isProd ? "/portfolio/" : "",
   images: {
-    unoptimized: true,    // next/image optimisation requires a server
+    unoptimized: true,
   },
-  // cacheComponents and partialPrefetching are incompatible with output: export
   cacheComponents: false,
   partialPrefetching: false,
 };
